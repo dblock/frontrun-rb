@@ -21,6 +21,6 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup, commands, tests, and PR rules
 
 ## Safety
 
-- Do not merge, publish, dispatch the Release workflow, or create release tags without authorization. Releases run only through `.github/workflows/release.yml` with ruby-gem-release; `rake release` is disabled. Keep the ruby-gem-release gem and the workflow's `@v<version>` tag in step. See RELEASING.
+- Do not merge, publish, dispatch the Release workflow, or create release tags without authorization. Releases run only through `.github/workflows/release.yml` with ruby-gem-release; `rake release` is disabled. Keep the ruby-gem-release gem and the workflow on the same version; Dependabot updates them together. See RELEASING.
 - Never force-push `master`.
 - Preserve unrelated changes, and never discard work to clean up.

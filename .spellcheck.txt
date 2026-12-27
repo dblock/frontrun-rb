@@ -3,6 +3,7 @@ ci
 CLI
 crystalball
 dblock
+Dependabot
 Frontrun
 Gemfile
 gemspec
@@ -28,6 +29,7 @@ ruleset
 SHA
 sharded
 sharding
+SHAs
 SimpleCov
 SimpleCov's
 spectracer
